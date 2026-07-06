@@ -1,0 +1,239 @@
+{
+  "configuracoes": {
+    "titulo_jogo": "DECIFRANDO ENIGMAS",
+    "total_niveis": 2
+  },
+  "ativo": {
+    "jogador": {
+      "origem": "PLANETA XYLOS",
+      "especializacao": "EXPLORAÇÃO ARQUEOLÓGICA",
+      "funcao": "LÍDER DA EXPEDIÇÃO",
+      "status": "ATIVO",
+      "eficiencia": "EM PROGRESSO",
+      "habilidade": "DECIFRAR ANOMALIAS"
+    },
+    "aida": {
+      "nome": "A.I.D.A.",
+      "origem": "XYLOS - NÚCLEO CENTRAL",
+      "especializacao": "PROCESSAMENTO DE DADOS",
+      "funcao": "IA AUXILIAR DE BORDO",
+      "status": "ONLINE",
+      "eficiencia": "99.9%",
+      "habilidade": "ANÁLISE GEOESPACIAL"
+    },
+    "prisma": {
+      "nome": "PRISMA DE CRONOS",
+      "origem": "XYLOS - FORJA ESTELAR",
+      "especializacao": "DOBRA ESPAÇO-TEMPORAL",
+      "funcao": "NÚCLEO DE ENERGIA",
+      "status": "FRAGMENTADO (10 PARTES)",
+      "eficiencia": "0% (OFFLINE)",
+      "habilidade": "SALTO INTERESTELAR"
+    },
+    "nave": {
+      "nome": "NAVE PRISMA",
+      "origem": "XYLOS - ESTALEIRO ORBITAL",
+      "especializacao": "TRANSPORTE DE LONGO ALCANCE",
+      "funcao": "BASE DE OPERAÇÕES",
+      "status": "DANOS CRÍTICOS NA FUSELAGEM",
+      "eficiencia": "15%",
+      "habilidade": "SUPORTE VITAL E DEFESA"
+    },
+    "npcs": {
+      "nome": "HABITANTES DA TERRA",
+      "origem": "PLANETA TERRA",
+      "especializacao": "CULTURA LOCAL",
+      "funcao": "FORNECER PISTAS",
+      "status": "DIVERSOS",
+      "eficiencia": "VARIÁVEL",
+      "habilidade": "CONHECIMENTO DE TERRENO"
+    }
+  },
+  "niveis": {
+    "egito": {
+      "nome_cenario": "EGITO",
+      "dialogo_chegada": "VOCÊ ACABOU DE CHEGAR! EXPLORE MAIS E APRENDA SOBRE A NOSSA CULTURA.",
+      "dialogo_insistencia": "VOCÊ AQUI DE NOVO? APROVEITE PARA APRENDER MAIS COM A NOSSA CIVILIZAÇÃO, VÁ EXPLORAR!",
+      "dialogos_npc": [
+        "OLÁ, EXPLORADOR! AS AREIAS ESCONDEM MUITOS SEGREDOS.",
+        "DIZEM QUE O FARAÓ DEIXOU UM ENIGMA NESTA SALA.",
+        "MANTENHA OS OLHOS ABERTOS, PISTAS PODEM ESTAR EM QUALQUER LUGAR."
+      ],
+      "Itens_exploracao": {
+        "Item_1": {
+          "titulo": "A ESFINGE",
+          "texto": "A GRANDE ESFINGE DE GIZÉ REPRESENTA UM GUARDIÃO COM CORPO DE LEÃO E CABEÇA HUMANA, SIMBOLIZANDO PODER E INTELIGÊNCIA.💡CURIOSIDADE: SEU NARIZ DESAPARECEU HÁ SÉCULOS, E ATÉ HOJE NÃO SE SABE EXATAMENTE COMO ISSO ACONTECEU."
+        },
+        "Item_2": {
+          "titulo": "PIRÂMIDE DE QUÉOPS",
+          "texto": "A GRANDE PIRÂMIDE DE QUÉOPS É A MAIOR PIRÂMIDE JÁ CONSTRUÍDA E UMA DAS SETE MARAVILHAS DO MUNDO ANTIGO. 💡 CURIOSIDADE: ELA FOI FEITA COM MILHÕES DE BLOCOS DE PEDRA, ALGUNS PESANDO VÁRIAS TONELADAS."
+        },
+        "Item_3": {
+          "titulo": "CAMELO",
+          "texto": "O CAMELO ERA ESSENCIAL PARA TRANSPORTE NO DESERTO, CAPAZ DE RESISTIR DIAS SEM ÁGUA E CARREGAR GRANDES CARGAS.💡CURIOSIDADE: APESAR DE SER SÍMBOLO DO EGITO HOJE, ELE SÓ SE TORNOU COMUM NA REGIÃO MILHARES DE ANOS DEPOIS DOS FARAÓS."
+        },
+        "Item_4": {
+          "titulo": "RIO NILO",
+          "texto": "O RIO NILO ERA A PRINCIPAL FONTE DE VIDA NO EGITO, PERMITINDO AGRICULTURA EM MEIO AO DESERTO GRAÇAS ÀS SUAS CHEIAS ANUAIS.💡CURIOSIDADE: OS EGÍPCIOS USAVAM O CICLO DO NILO PARA CRIAR SEU CALENDÁRIO."
+        },
+        "Item_5": {
+          "titulo": "PIRÂMIDE DE MIQUERINOS",
+          "texto": "A PIRÂMIDE DE MIQUERINOS É A MENOR DAS TRÊS PRINCIPAIS PIRÂMIDES DE GIZÉ, CONSTRUÍDA PARA O FARAÓ MIQUERINOS E CONHECIDA POR SEU ACABAMENTO MAIS DETALHADO EM ALGUMAS PARTES.💡CURIOSIDADE: SUA BASE FOI REVESTIDA COM GRANITO VERMELHO, UM MATERIAL MAIS RARO E RESISTENTE DO QUE O USADO NAS OUTRAS PIRÂMIDES."
+        },
+        "Item_6": {
+          "titulo": "ARTEFATOS ARTESANAIS",
+          "texto": "OS EGÍPCIOS PRODUZIAM ARTEFATOS COMO AMULETOS, JOIAS E VASOS, USADOS TANTO NO DIA A DIA QUANTO EM RITUAIS RELIGIOSOS.💡CURIOSIDADE: O ESCARAVELHO ERA UM DOS AMULETOS MAIS POPULARES, SIMBOLIZANDO RENASCIMENTO."
+        },
+        "Item_7": {
+          "titulo": "ARQUITETURA",
+          "texto": "AS CONSTRUÇÕES EGÍPCIAS, COMO TUMBAS E CASAS, ERAM FEITAS COM PAREDES GROSSAS DE PEDRA OU BARRO, PROJETADAS PARA ISOLAR O CALOR INTENSO DO DIA E CONSERVAR O CALOR DURANTE AS NOITES FRIAS DO DESERTO. PEQUENAS ABERTURAS AJUDAVAM A CONTROLAR A VENTILAÇÃO E MANTER O INTERIOR MAIS FRESCO.💡CURIOSIDADE: ESSE TIPO DE CONSTRUÇÃO FUNCIONA COMO UM “ISOLANTE NATURAL”, E TÉCNICAS PARECIDAS AINDA SÃO USADAS EM REGIÕES DESÉRTICAS ATÉ HOJE."
+        }
+      },
+      "quiz": [
+        {
+          "pergunta": "QUAL ERA A PRINCIPAL FUNÇÃO DAS PIRÂMIDES NO EGITO ANTIGO?",
+          "opcoes_resposta": ["CASAS REAIS", "MERCADOS", "TUMBAS DE FARAÓS", "TEMPLOS RELIGIOSOS"],
+          "resposta_correta": "TUMBAS DE FARAÓS"
+        },
+        {
+          "pergunta": "QUAL RIO ERA ESSENCIAL PARA A VIDA NO EGITO ANTIGO?",
+          "opcoes_resposta": ["RIO NILO", "RIO TIGRE", "RIO EUFRATES", "RIO JORDÃO"],
+          "resposta_correta": "RIO NILO"
+        },
+        {
+          "pergunta": "O QUE ERAM OS HIERÓGLIFOS?",
+          "opcoes_resposta": ["ROUPAS REAIS", "TIPO DE CONSTRUÇÃO", "ARMAS DE GUERRA", "SISTEMA DE ESCRITA"],
+          "resposta_correta": "SISTEMA DE ESCRITA"
+        },
+        {
+          "pergunta": "QUAL ANIMAL ERA CONHECIDO COMO 'NAVIO DO DESERTO'?",
+          "opcoes_resposta": ["LEÃO", "CAMELO", "CAVALO", "ELEFANTE"],
+          "resposta_correta": "CAMELO"
+        },
+        {
+          "pergunta": "O QUE A ESFINGE REPRESENTA?",
+          "opcoes_resposta": ["UM GUARDIÃO COM CORPO DE LEÃO", "UM FARAÓ SENTADO", "UM TEMPLO", "UM DEUS DO SOL"],
+          "resposta_correta": "UM GUARDIÃO COM CORPO DE LEÃO"
+        },
+        {
+          "pergunta": "QUAL PIRÂMIDE É A MAIOR DO EGITO?",
+          "opcoes_resposta": ["MIQUERINOS", "QUÉFREN", "QUÉOPS", "SAQQARA"],
+          "resposta_correta": "QUÉOPS"
+        },
+        {
+          "pergunta": "POR QUE AS CONSTRUÇÕES EGÍPCIAS TINHAM PAREDES GROSSAS?",
+          "opcoes_resposta": ["DEFESA CONTRA GUERRAS", "ESTÉTICA", "DECORAÇÃO", "ISOLAMENTO TÉRMICO"],
+          "resposta_correta": "ISOLAMENTO TÉRMICO"
+        },
+        {
+          "pergunta": "O QUE ERAM OS AMULETOS EGÍPCIOS?",
+          "opcoes_resposta": ["ARMAS", "OBJETOS DE PROTEÇÃO ESPIRITUAL", "MOEDAS", "FERRAMENTAS AGRÍCOLAS"],
+          "resposta_correta": "OBJETOS DE PROTEÇÃO ESPIRITUAL"
+        },
+        {
+          "pergunta": "QUAL MATERIAL ERA COMUM NAS CONSTRUÇÕES EGÍPCIAS?",
+          "opcoes_resposta": ["VIDRO", "AÇO", "PEDRA E BARRO", "PLÁSTICO"],
+          "resposta_correta": "PEDRA E BARRO"
+        },
+        {
+          "pergunta": "QUEM GOVERNAVA O EGITO ANTIGO?",
+          "opcoes_resposta": ["FARAÓS", "REIS", "IMPERADORES", "GENERAIS"],
+          "resposta_correta": "FARAÓS"
+        }
+      ]
+    },
+    "italia": {
+      "nome_cenario": "ITÁLIA",
+      "dialogo_chegada": "BENVENUTO! VOCÊ ACABOU DE CHEGAR. EXPLORE CADA CANTO E DESCUBRA A NOSSA RICA HISTÓRIA.",
+      "dialogo_insistencia": "MAMMA MIA, VOCÊ DE NOVO POR AQUI? APROVEITE PARA ADMIRAR NOSSA ARTE E ARQUITETURA, VÁ EXPLORAR!",
+      "dialogos_npc": [
+        "OLÁ, EXPLORADOR! O IMPÉRIO ROMANO DEIXOU MARCAS PROFUNDAS E MUITOS SEGREDOS POR AQUI.",
+        "DIZEM QUE OS GRANDES MESTRES DO RENASCIMENTO ESCONDERAM ENIGMAS EM SUAS OBRAS.",
+        "MANTENHA OS OLHOS ABERTOS, A HISTÓRIA DA ITÁLIA ESTÁ VIVA EM CADA RUÍNA E MONUMENTO.",
+        "PRESTE ATENÇÃO... ALGUNS DIZEM QUE AINDA DÁ PARA OUVIR O ECO DOS GLADIADORES NO COLISEU."
+      ],
+      "Itens_exploracao": {
+        "Item_1": {
+          "titulo": "COLISEU",
+          "texto": "O COLISEU ERA USADO PARA COMBATES DE GLADIADORES E ESPETÁCULOS PÚBLICOS QUE REUNIAM MILHARES DE PESSOAS.💡CURIOSIDADE: ELE PODIA SER PARCIALMENTE INUNDADO PARA SIMULAR BATALHAS NAVAIS."
+        },
+        "Item_2": {
+          "titulo": "PANTEÃO",
+          "texto": "O PANTEÃO DE ROMA É UM DOS EDIFÍCIOS MAIS BEM PRESERVADOS DA ROMA ANTIGA, FAMOSO POR SUA ENORME CÚPULA.💡CURIOSIDADE: NO TOPO DA CÚPULA HÁ UM BURACO (ÓCULO) QUE DEIXA A LUZ ENTRAR — E ATÉ CHUVA!"
+        },
+        "Item_3": {
+          "titulo": "FÓRUM ROMANO",
+          "texto": "O FÓRUM ROMANO ERA O CORAÇÃO DA VIDA PÚBLICA ROMANA, ONDE ACONTECIAM DEBATES, COMÉRCIO E CERIMÔNIAS.💡CURIOSIDADE: ERA COMO O “CENTRO DA CIDADE” DA ROMA ANTIGA."
+        },
+        "Item_4": {
+          "titulo": "ARCO DE TITO",
+          "texto": "O ARCO DE TITO FOI CONSTRUÍDO PARA CELEBRAR VITÓRIAS MILITARES E HOMENAGEAR O IMPERADOR TITO.💡CURIOSIDADE: ELE MOSTRA EM RELEVO A CONQUISTA DE JERUSALÉM."
+        },
+        "Item_5": {
+          "titulo": "ARCO DE CONSTANTINO",
+          "texto": "O ARCO DE CONSTANTINO CELEBRA A VITÓRIA DE CONSTANTINO E MARCA UMA MUDANÇA IMPORTANTE NO IMPÉRIO ROMANO.💡CURIOSIDADE: PARTES DO ARCO FORAM REUTILIZADAS DE MONUMENTOS MAIS ANTIGOS."
+        },
+        "Item_6": {
+          "titulo": "TEMPLO ROMANO",
+          "texto": "OS TEMPLOS ROMANOS ERAM LOCAIS SAGRADOS DEDICADOS AOS DEUSES, COM ARQUITETURA BASEADA NA SIMETRIA E COLUNAS IMPONENTES.💡CURIOSIDADE: MUITOS TEMPLOS ROMANOS FORAM INSPIRADOS NA ARQUITETURA GREGA."
+        },
+        "Item_7": {
+          "titulo": "RIO TIGRE",
+          "texto": "O RIO TIGRE FOI FUNDAMENTAL PARA O DESENVOLVIMENTO DAS PRIMEIRAS CIVILIZAÇÕES DA MESOPOTÂMIA, JUNTO COM O RIO EUFRATES.💡CURIOSIDADE: SUAS CHEIAS ERAM IMPREVISÍVEIS, AO CONTRÁRIO DO NILO."
+        }
+      },
+      "quiz": [
+        {
+          "pergunta": "QUEM LUTAVA NO COLISEU?",
+          "opcoes_resposta": ["CAVALEIROS", "GLADIADORES", "SAMURAIS", "NINJAS"],
+          "resposta_correta": "GLADIADORES"
+        },
+        {
+          "pergunta": "QUAL É A CAPITAL DA ITÁLIA?",
+          "opcoes_resposta": ["MILÃO", "VENEZA", "FLORENÇA", "ROMA"],
+          "resposta_correta": "ROMA"
+        },
+        {
+          "pergunta": "PARA QUE SERVIA O COLISEU?",
+          "opcoes_resposta": ["JOGOS E BATALHAS", "REUNIÕES POLÍTICAS", "ESCOLA", "TEMPLO RELIGIOSO"],
+          "resposta_correta": "JOGOS E BATALHAS"
+        },
+        {
+          "pergunta": "O QUE É O PANTEÃO?",
+          "opcoes_resposta": ["UMA ARENA", "UM MERCADO", "UM TEMPLO ROMANO", "UM CASTELO"],
+          "resposta_correta": "UM TEMPLO ROMANO"
+        },
+        {
+          "pergunta": "QUAL ERA A FUNÇÃO DO FÓRUM ROMANO?",
+          "opcoes_resposta": ["TREINAMENTO MILITAR", "CENTRO DA VIDA PÚBLICA", "ARENA DE LUTA", "RESIDÊNCIA REAL"],
+          "resposta_correta": "CENTRO DA VIDA PÚBLICA"
+        },
+        {
+          "pergunta": "O QUE CELEBRAVAM OS ARCOS ROMANOS?",
+          "opcoes_resposta": ["CASAMENTOS", "FESTIVAIS AGRÍCOLAS", "JOGOS OLÍMPICOS", "VITÓRIAS MILITARES"],
+          "resposta_correta": "VITÓRIAS MILITARES"
+        },
+        {
+          "pergunta": "QUAL CARACTERÍSTICA MARCA A ARQUITETURA ROMANA?",
+          "opcoes_resposta": ["COLUNAS E ARCOS", "PIRÂMIDES", "CASAS DE MADEIRA", "TORRES DE VIDRO"],
+          "resposta_correta": "COLUNAS E ARCOS"
+        },
+        {
+          "pergunta": "O QUE EXISTE NO TOPO DO PANTEÃO QUE DEIXA A LUZ ENTRAR?",
+          "opcoes_resposta": ["JANELA LATERAL", "VARANDA", "ÓCULO", "PORTA ABERTA"],
+          "resposta_correta": "ÓCULO"
+        },
+        {
+          "pergunta": "QUAL MATERIAL ERA MUITO USADO PELOS ROMANOS?",
+          "opcoes_resposta": ["MADEIRA", "CONCRETO", "GELO", "PLÁSTICO"],
+          "resposta_correta": "CONCRETO"
+        },
+        {
+          "pergunta": "QUEM GOVERNAVA O IMPÉRIO ROMANO?",
+          "opcoes_resposta": ["PRESIDENTES", "FARAÓS", "IMPERADORES", "CHEFES TRIBAIS"],
+          "resposta_correta": "IMPERADORES"
+        }
+      ]
+    }
+  }
+}

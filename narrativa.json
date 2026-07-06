@@ -1,0 +1,193 @@
+{
+  "narrativa_inicio": [
+    {
+      "id_fala": 0,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "DIÁRIO DE BORDO XYLOSIANO. SETOR DA VIA LÁCTEA. COMANDANTE [NOME], TERMINAMOS DE MAPEAR AS NEBULOSAS LOCAIS. NENHUMA ANOMALIA DETECTADA."
+    },
+    {
+      "id_fala": 1,
+      "cena_fundo": "cena-0",
+      "personagem": "[NOME]",
+      "avatar": "jogador_animado",
+      "texto": "ÓTIMO, A.I.D.A.! NOSSA EXPEDIÇÃO ESTÁ SENDO UM SUCESSO. ESCANEIE AQUELE PLANETA AZUL ALI EMBAIXO. OS SENSORES INDICAM MUITA H²O... A FAMOSA 'ÁGUA'."
+    },
+    {
+      "id_fala": 2,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_alerta",
+      "texto": "ALERTA! TEMPESTADE DE POEIRA CÓSMICA NÃO MAPEADA ATINGINDO OS ESCUDOS! OS ESTABILIZADORES ESTÃO FALHANDO!",
+      "evento": "tremer_tela"
+    },
+    {
+      "id_fala": 3,
+      "cena_fundo": "cena-0",
+      "personagem": "[NOME]",
+      "avatar": "jogador_desesperado",
+      "texto": "OS CONTROLES NÃO RESPONDEM! RELATÓRIO DO NÚCLEO DE ENERGIA, AGORA!"
+    },
+    {
+      "id_fala": 4,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_alerta",
+      "texto": "O PRISMA DE CRONOS ESTÁ SUPERAQUECENDO DEVIDO À TURBULÊNCIA! A DOBRA DO ESPAÇO-TEMPO ESTÁ ENTRANDO EM COLAPSO!"
+    },
+    {
+      "id_fala": 5,
+      "cena_fundo": "cena-0",
+      "personagem": "[NOME]",
+      "avatar": "jogador_desesperado",
+      "texto": "SEM ELE, NÃO TEMOS COMO VOLTAR PARA CASA! PREPARE-SE PARA O IMPACTO, A GRAVIDADE DA TERRA ESTÁ NOS PUXANDO!"
+    },
+    {
+      "id_fala": 6,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "POUSO DE EMERGÊNCIA CONCLUÍDO. DANOS CRÍTICOS NA FUSELAGEM. O PRISMA DE CRONOS SE PARTIU EM 10 FRAGMENTOS E SE ESPALHOU PELO PLANETA."
+    },
+    {
+      "id_fala": 7,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "COMANDANTE [NOME], MINHAS PROJEÇÕES INDICAM QUE RECUPERAR OS FRAGMENTOS EM TERRITÓRIO DESCONHECIDO SERÁ UM GRANDE DESAFIO."
+    },
+    {
+      "id_fala": 8,
+      "cena_fundo": "cena-0",
+      "personagem": "[NOME]",
+      "avatar": "jogador_animado",
+      "texto": "EU NUNCA RECUSO UM DESAFIO, A.I.D.A. VAMOS EXPLORAR ESSAS TERRAS E RECUPERAR NOSSO PRISMA."
+    },
+    {
+      "id_fala": 9,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "MÓDULO DE EXPLORAÇÃO TERRESTRE CONFIGURADO. TRANSFERINDO INTERFACE DE CONTROLE."
+    },
+    {
+      "id_fala": 10,
+      "cena_fundo": "cena-0",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "AGUARDANDO DIRETRIZES, COMANDANTE [NOME]. CONFIRME NA TELA SE DESEJA INICIAR A MISSÃO.",
+      "evento": "abrir_popup_missao"
+    }
+  ],
+  "menu": [
+    {
+      "id_fala": 0,
+      "cena_fundo": "cena-1",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "ACESSO TOTAL CONCEDIDO. BEM-VINDO AO PAINEL DE CONTROLE DA EXPEDIÇÃO, COMANDANTE [NOME]."
+    },
+    {
+      "id_fala": 1,
+      "cena_fundo": "cena-1",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "ACESSE O DIÁRIO DE BORDO PARA REVER NOSSOS DADOS OU O REGISTRO DA TRIPULAÇÃO."
+    },
+    {
+      "id_fala": 2,
+      "cena_fundo": "cena-1",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "QUANDO ESTIVER PRONTO, CLIQUE EM MISSÃO PRINCIPAL PARA COMEÇARMOS A BUSCA!",
+      "evento": "liberar_botoes"
+    }
+  ],
+  "mapa": [
+    {
+      "id_fala": 0,
+      "cena_fundo": "cena-2",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "RASTREADOR GLOBAL ATIVADO. DETECTEI 10 ANOMALIAS DE ENERGIA ESPALHADAS PELOS CONTINENTES."
+    },
+    {
+      "id_fala": 1,
+      "cena_fundo": "cena-2",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "O SINAL MAIS FORTE VEM DE UM VASTO DESERTO COBERTO DE AREIA. PONTO DE INTERESSE: EGITO.",
+      "evento": "piscar_egito"
+    }
+  ],
+  "avisos": {
+    "incompleto": {
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_alerta",
+      "texto": "COMANDANTE, AINDA NÃO LOCALIZAMOS O FRAGMENTO DO PRISMA NESTE LOCAL. PRECISAMOS CONCLUIR A EXPLORAÇÃO E O QUIZ ANTES DE PARTIR!"
+    }
+  },
+  "transicoes": {
+    "2": {
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "FRAGMENTO RECUPERADO! NOSSOS SENSORES INDICAM QUE A PRÓXIMA ANOMALIA ESTÁ NA ITÁLIA. PREPARE-SE PARA A VIAGEM."
+    },
+    "3": {
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "EXCELENTE TRABALHO NA ITÁLIA! O PRÓXIMO SINAL VEM DAS MONTANHAS DO PERU. AJUSTANDO COORDENADAS..."
+    },
+    "4": {
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "MAIS UM FRAGMENTO SEGURO! PRÓXIMA PARADA: JAPÃO. OS MISTÉRIOS CONTINUAM."
+    }
+  },
+  "narrativa_final": [
+    {
+      "id_fala": 0,
+      "cena_fundo": "cena-3",
+      "personagem": "[NOME]",
+      "avatar": "jogador_animado",
+      "texto": "CONSEGUIMOS, A.I.D.A.! A NAVE JÁ TEM ENERGIA SUFICIENTE PARA VOLTARMOS A XYLOS."
+    },
+    {
+      "id_fala": 1,
+      "cena_fundo": "cena-3",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "MOTORES ATIVADOS. QUAL É O SEU RELATÓRIO SOBRE A TERRA, COMANDANTE [NOME]?"
+    },
+    {
+      "id_fala": 2,
+      "cena_fundo": "cena-3",
+      "personagem": "[NOME]",
+      "avatar": "jogador_padrao",
+      "texto": "É UM MUNDO INCRÍVEL. ELES CONSTROEM MONUMENTOS GIGANTES DE PEDRA, METAL E MÁRMORE PARA CELEBRAR SUA HISTÓRIA."
+    },
+    {
+      "id_fala": 3,
+      "cena_fundo": "cena-3",
+      "personagem": "[NOME]",
+      "avatar": "jogador_padrao",
+      "texto": "CADA LUGAR QUE EXPLORAMOS FOI UMA DESCOBERTA FASCINANTE."
+    },
+    {
+      "id_fala": 4,
+      "cena_fundo": "cena-3",
+      "personagem": "A.I.D.A.",
+      "avatar": "aida_padrao",
+      "texto": "REGISTRO SALVO. ENCERRANDO CONEXÃO."
+    },
+    {
+      "id_fala": 5,
+      "cena_fundo": "cena-3",
+      "personagem": "[NOME]",
+      "avatar": "jogador_animado",
+      "texto": "SABE, A.I.D.A... EU AINDA ACHO QUE A TORRE EIFFEL DARIA UMA ÓTIMA ANTENA PARA A NOSSA NAVE. VAMOS PARA CASA!",
+      "evento": "reiniciar_jogo"
+    }
+  ]
+}
